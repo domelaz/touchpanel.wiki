@@ -13,7 +13,7 @@ git status
 
 ## Как бороться
 
-Для начала найти общего "родителя".
+Для начала найти общего "родителя".  
 _Выводим лог для двух веток, indigo (локальная) и github/indigo (гитхабская). В каком-то месте они начнут разветвляться, это родитель и есть. К примеру, это 93e213a_
 ```
 git log --graph indigo github/indigo
@@ -65,3 +65,7 @@ git status
 #
 nothing to commit (working directory clean)
 ```
+
+## Всё пропало!
+
+Чутка ошибся и убил свои коммиты? [Рефлог](https://www.google.ru/search?q=git+reflog)!
